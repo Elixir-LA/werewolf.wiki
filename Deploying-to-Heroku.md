@@ -26,3 +26,7 @@ Reference:
 
 * https://github.com/HashNuke/heroku-buildpack-elixir
 * https://github.com/gjaldon/heroku-buildpack-phoenix-static
+
+## Push the repo
+
+On the next push to Heroku, Heroku will install the buildpacks.
